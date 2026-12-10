@@ -1,0 +1,49 @@
+.profile{
+  background: #0d2c54;
+  border-radius: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+  max-width: 350px;
+  box-shadow:  0 4px 12px rgba(0, 0, 0, 0.2);
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.image{
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+h1{
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+.first{
+  color: #43b7e9;
+}
+.second{
+  color: #ffffff;
+}
+.third{
+  color: #4890ed;
+}
+p{
+  font-size: 15px;
+  line-height: 1.5;
+}
+.watch{
+  display: inline-block;
+  padding: 5px 10px;
+  margin: 12px;
+  background-color: #124f8e;
+  border-radius: 20px;
+  font-size: 16px;
+  color: #ffffff;
+  
+}
