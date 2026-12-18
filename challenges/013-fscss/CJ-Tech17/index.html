@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090914">
+<meta name="description" content="PRISM LAB by CJ-Tech17 — a digital atelier of expressive gradient colour systems.">
+<title>PRISM LAB — A Digital Colour Atelier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">✳</span><span>CJ-TECH17 <small>/ PRISM LAB</small></span></a>
+  <nav>
+    <a href="#explore">Explore</a>
+    <a href="#collection">Collection <span>12</span></a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="nav-cta" href="#collection">Discover palettes ↗</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="live-dot"></span> AN EXPERIMENT IN COLOUR · VOL. 001</div>
+    <h1>Colour beyond<br>the <em>ordinary.</em></h1>
+    <p class="hero-text">A curated collection of expressive gradients. Crafted for interfaces, identities and everything in between.</p>
+    <div class="hero-actions">
+      <a class="primary-btn" href="#collection">Explore the collection <span>↗</span></a>
+      <span class="hero-note">12 palettes · Infinite possibilities</span>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="hero-orb"></div>
+    <div class="art-label label-top">COLOUR / 001</div>
+    <div class="art-label label-bottom">FORM FOLLOWS FEELING</div>
+  </div>
+  <div class="hero-index">01 <span>—</span> 12</div>
+</section>
+
+<div class="ticker"><div class="ticker-track">
+  <span>COLOUR IS A LANGUAGE</span><b>✳</b><span>DESIGN WITHOUT LIMITS</span><b>✳</b><span>MAKE SOMETHING FEEL</span><b>✳</b><span>COLOUR IS A LANGUAGE</span><b>✳</b><span>DESIGN WITHOUT LIMITS</span><b>✳</b>
+</div></div>
+
+<section class="collection-section" id="collection">
+  <div class="section-heading" id="explore">
+    <div><div class="eyebrow">THE CURATED ARCHIVE / 001—012</div><h2>Find your <em>colour.</em></h2></div>
+    <p>Each palette is a starting point.<br>Take it somewhere unexpected.</p>
+  </div>
+  <div class="palette-grid" id="palette-grid"></div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-symbol">✳</div>
+  <div class="eyebrow">THE CREATOR'S NOTE</div>
+  <h2>Made with curiosity.<br><em>Built to inspire.</em></h2>
+  <p>PRISM LAB is an exploration of colour, code and creative expression — designed and developed by Joshua Onofe.</p>
+  <a href="https://github.com/CJ-Tech17" target="_blank" rel="noopener">MEET THE CREATOR <span>↗</span></a>
+</section>
+</main>
+
+<footer><span>© 2026 CJ-TECH17</span><span>PRISM LAB · A DIGITAL COLOUR ATELIER</span><span>DESIGNED & BUILT WITH INTENTION ✳</span></footer>
+
+<div class="toast" id="toast">CSS copied to clipboard ✓</div>
+
+<script>
+const palettes = [
+ ["Aurora Flux","ELECTRIC / 01","#00F5D4","#00A6FB","#7257FF","A luminous rush of cyan, blue and ultraviolet."],
+ ["Solar Éclat","RADIANT / 02","#F6C66A","#E99B65","#D96C63","Warm golden light dissolving into soft coral."],
+ ["Velvet Nocturne","DARK / 03","#24133F","#7046A8","#D58BCB","A deep, expressive blend of plum and orchid."],
+ ["Oceanic Depth","COOL / 04","#071B3B","#155E9A","#36C6B5","The quiet depth of midnight water."],
+ ["Rosewater","SOFT / 05","#A95C73","#E5A0A0","#F4C9A8","Dusty rose meets delicate peach."],
+ ["Jade Empire","NATURAL / 06","#075B50","#19A58A","#B7E4C7","A rich mineral journey through jade."],
+ ["Ember Theory","WARM / 07","#672D32","#C65D3B","#F0A15B","Terracotta heat with a copper glow."],
+ ["Glacier","ICE / 08","#C5E8F2","#82BBD7","#A99BE8","A cool atmosphere of ice and lavender."],
+ ["Digital Orchid","VIVID / 09","#5425B8","#B42BD2","#F06BAA","A vivid collision of violet and fuchsia."],
+ ["Desert Luxe","EARTH / 10","#9B6248","#D49B68","#F0D5A5","Sunlit sandstone, caramel and ivory."],
+ ["Celestial","COSMIC / 11","#20205B","#4659B9","#A3B3F2","A journey through indigo and starlight."],
+ ["Obsidian Gold","NOIR / 12","#17191E","#8D6B35","#E6C987","Dark elegance with an antique gold finish."]
+];
+
+const grid = document.getElementById("palette-grid");
+palettes.forEach((p,i) => {
+  const card = document.createElement("article");
+  card.className = "palette-card reveal";
+  card.innerHTML = `
+    <div class="swatch swatch-${i+1}"></div>
+    <div class="card-meta"><span>${p[1]}</span><span>0${i+1}</span></div>
+    <div class="card-title"><div><h3>${p[0]}</h3><p>${p[5]}</p></div><button class="copy-btn" aria-label="Copy ${p[0]} CSS">COPY ↗</button></div>
+    <div class="colour-values"><span>${p[2]}</span><span>${p[3]}</span><span>${p[4]}</span></div>`;
+  card.querySelector(".copy-btn").addEventListener("click", async () => {
+    const css = `background: linear-gradient(135deg, ${p[2]}, ${p[3]}, ${p[4]});`;
+    try {
+      await navigator.clipboard.writeText(css);
+    } catch {
+      const input = document.createElement("textarea");
+      input.value = css; document.body.appendChild(input);
+      input.select(); document.execCommand("copy"); input.remove();
+    }
+    const toast = document.getElementById("toast");
+    toast.textContent = `${p[0]} CSS copied ✓`;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 1800);
+  });
+  grid.appendChild(card);
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold: 0.12});
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
