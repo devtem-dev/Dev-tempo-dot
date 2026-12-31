@@ -1,0 +1,11 @@
+Hello, Dev Tempo!
+
+This is my solution to challenge 013 EXTRA: File Reader.
+
+The program reads this file one line at a time.
+It continues until it reaches the end of the file.
+
+Using a context manager also ensures the file is closed
+when reading finishes or an error occurs.
+
+Keep learning and keep building!

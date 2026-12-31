@@ -1,28 +1,38 @@
-013-EXTRA: FILE READER
+# 013 EXTRA — File Reader
 
-<badge>LEVEL-UP EXTRA CHALLENGE</badge>
+A small Python program that opens a text file and prints its contents in the terminal.
 
-This is not a regular match. It's an additional programming challenge for anyone who wants to level up.
+## Requirements
 
-Your task:
+- Python 3.8 or newer
+- No third-party packages
 
-Write a small program that reads the contents of a file and displays them in the terminal.
+## Run the program
 
-Requirements:
+From the repository root:
 
-- Use your favourite programming language.
-- Open and read a file from your project directory.
-- Display the file contents.
-- Handle cases where the file cannot be opened.
-- Your program should read multiple lines, not just the first one.
+```bash
+python challenges/013-ex-file-reader/main.py
+```
 
-Submission:
-Create your solution inside:
+Or from this directory:
 
-"challenges/013-ex-file-reader/"
+```bash
+cd challenges/013-ex-file-reader
+python main.py
+```
 
-Include your source code, a sample text file and a short README explaining how to run it.
+## Files
 
-Level-up objective: Understand file handling in your chosen language. Don't just generate code. Learn how opening, reading and handling files actually work.
+- `main.py` — reads the sample file and prints its contents.
+- `sample.txt` — sample text containing multiple lines.
 
-This is an opportunity to practise beyond the regular matches.
+## How it works
+
+- `Path(__file__).parent` locates the directory containing the script.
+- `open(path, "r", encoding="utf-8")` opens the file for reading as UTF-8 text.
+- `file.read()` reads the complete contents of the file.
+- `with` ensures that the file is closed when reading is finished, even if an error occurs.
+- The exception handlers report a missing file, denied permission, or another operating-system error.
+
+To test the missing-file handler, temporarily rename `sample.txt`, run the program, and then restore the original filename.
