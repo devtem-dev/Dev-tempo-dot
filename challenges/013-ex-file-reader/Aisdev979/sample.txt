@@ -1,0 +1,16 @@
+Tech Story: The Bug That Almost Shut Down the Internet
+In 2017, a small mistake in a software update caused a major outage at Amazon Web Services (AWS).
+
+A developer working on an AWS system accidentally removed more servers than intended while debugging an issue. The action affected a critical part of AWS's infrastructure, causing widespread disruption to services that depended on it.
+
+Websites and applications across the internet experienced problems because they relied on AWS to operate.
+
+The interesting lesson?
+
+A single mistake in a highly connected system can affect millions of people and businesses.
+
+This is why software engineering places so much importance on:
+- Testing before deployment.
+- Access controls and permissions.
+- Monitoring and logging.
+- Having reliable backup and recovery systems.
