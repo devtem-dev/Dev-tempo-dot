@@ -1,0 +1,13 @@
+Welcome to READR!
+
+READR is a lightweight terminal file reader built with Python.
+It demonstrates safe file handling and multi-line text reading.
+
+FEATURES
+- Reads UTF-8 text files.
+- Displays content with line numbers.
+- Calculates lines, words and characters.
+- Handles missing files and permission errors.
+- Restricts file access to its project directory.
+
+Built by Joshua Onofe (CJ-Tech17).
